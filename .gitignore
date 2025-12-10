@@ -1,0 +1,66 @@
+# -----------------------
+# Terraform
+# -----------------------
+# Local .terraform directories
+**/.terraform/*
+.terraform.tfstate.lock.info
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+terraform.tfstate*
+terraform.tfvars
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Sensitive variable files
+*.auto.tfvars
+*.tfvars
+
+# -----------------------
+# Lambda build artifacts
+# -----------------------
+infra/lambda_build/lambda.zip
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+
+# -----------------------
+# OS-specific junk
+# -----------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# -----------------------
+# Editor / IDE junk
+# -----------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -----------------------
+# Docker (later phases)
+# -----------------------
+docker-compose.override.yml
+*.log
